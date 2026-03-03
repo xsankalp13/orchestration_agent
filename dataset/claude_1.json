@@ -1,0 +1,1402 @@
+[
+    {
+        "text": "Write a blog post about remote work trends",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a tweet announcing our product launch",
+        "label": "writer"
+    },
+    {
+        "text": "Create a product description for noise-canceling headphones",
+        "label": "writer"
+    },
+    {
+        "text": "Write marketing copy for a SaaS subscription service",
+        "label": "writer"
+    },
+    {
+        "text": "Generate five catchy taglines for a fitness app",
+        "label": "writer"
+    },
+    {
+        "text": "Write an email newsletter about AI trends",
+        "label": "writer"
+    },
+    {
+        "text": "Create a LinkedIn post about leadership lessons",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a press release for our startup funding round",
+        "label": "writer"
+    },
+    {
+        "text": "Write a product landing page headline",
+        "label": "writer"
+    },
+    {
+        "text": "Create Instagram captions for a coffee shop brand",
+        "label": "writer"
+    },
+    {
+        "text": "Write a 500-word article on sustainable fashion",
+        "label": "writer"
+    },
+    {
+        "text": "Draft onboarding email sequence for new users",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling about page for a tech startup",
+        "label": "writer"
+    },
+    {
+        "text": "Generate ad copy for a Google Ads campaign",
+        "label": "writer"
+    },
+    {
+        "text": "Create a YouTube video description for a tutorial",
+        "label": "writer"
+    },
+    {
+        "text": "Write a case study about customer success story",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a cold outreach email for B2B sales",
+        "label": "writer"
+    },
+    {
+        "text": "Write engaging product review template",
+        "label": "writer"
+    },
+    {
+        "text": "Create a podcast episode description about entrepreneurship",
+        "label": "writer"
+    },
+    {
+        "text": "Write a motivational post for a productivity brand",
+        "label": "writer"
+    },
+    {
+        "text": "Draft social media content calendar for a startup",
+        "label": "writer"
+    },
+    {
+        "text": "Write FAQ section for an e-commerce website",
+        "label": "writer"
+    },
+    {
+        "text": "Create a compelling pitch deck narrative",
+        "label": "writer"
+    },
+    {
+        "text": "Write a feature announcement blog for SaaS product",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a referral program email for existing customers",
+        "label": "writer"
+    },
+    {
+        "text": "Write a white paper introduction on blockchain",
+        "label": "writer"
+    },
+    {
+        "text": "Create TikTok script for a product demo video",
+        "label": "writer"
+    },
+    {
+        "text": "Write job description for a senior data scientist",
+        "label": "writer"
+    },
+    {
+        "text": "Draft company values statement for a tech firm",
+        "label": "writer"
+    },
+    {
+        "text": "Write a holiday promotion email for retail brand",
+        "label": "writer"
+    },
+    {
+        "text": "Create thought leadership article on AI ethics",
+        "label": "writer"
+    },
+    {
+        "text": "Write a brand story for a health food startup",
+        "label": "writer"
+    },
+    {
+        "text": "Generate tweet thread on productivity hacks",
+        "label": "writer"
+    },
+    {
+        "text": "Write a sales page for an online course",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a mission statement for a nonprofit organization",
+        "label": "writer"
+    },
+    {
+        "text": "Create copy for a mobile app store listing",
+        "label": "writer"
+    },
+    {
+        "text": "Write an investor update email for a startup",
+        "label": "writer"
+    },
+    {
+        "text": "Generate creative slogans for an eco-friendly brand",
+        "label": "writer"
+    },
+    {
+        "text": "Write a user testimonial request email",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a changelog blog post for software update",
+        "label": "writer"
+    },
+    {
+        "text": "Create content for a webinar landing page",
+        "label": "writer"
+    },
+    {
+        "text": "Write a product comparison article for two laptops",
+        "label": "writer"
+    },
+    {
+        "text": "Draft an apology email after a service outage",
+        "label": "writer"
+    },
+    {
+        "text": "Write a growth hacking article for marketers",
+        "label": "writer"
+    },
+    {
+        "text": "Create engaging subject lines for email campaigns",
+        "label": "writer"
+    },
+    {
+        "text": "Write a startup origin story for the website",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a re-engagement email for inactive users",
+        "label": "writer"
+    },
+    {
+        "text": "Write SEO meta description for a blog post",
+        "label": "writer"
+    },
+    {
+        "text": "Create a brand voice guide for a fintech company",
+        "label": "writer"
+    },
+    {
+        "text": "Write a welcome message for a community platform",
+        "label": "writer"
+    },
+    {
+        "text": "Explain how transformers work in deep learning",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between AI and machine learning",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the concept of blockchain technology",
+        "label": "research"
+    },
+    {
+        "text": "Explain how CRISPR gene editing works",
+        "label": "research"
+    },
+    {
+        "text": "What is quantum computing and how does it work",
+        "label": "research"
+    },
+    {
+        "text": "Describe the history of the internet briefly",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of network effects in business",
+        "label": "research"
+    },
+    {
+        "text": "What is zero-knowledge proof in cryptography",
+        "label": "research"
+    },
+    {
+        "text": "Summarize how vaccines train the immune system",
+        "label": "research"
+    },
+    {
+        "text": "Explain reinforcement learning with a simple example",
+        "label": "research"
+    },
+    {
+        "text": "What is the meaning of entropy in thermodynamics",
+        "label": "research"
+    },
+    {
+        "text": "Describe product-market fit in startup terminology",
+        "label": "research"
+    },
+    {
+        "text": "Explain the CAP theorem in distributed systems",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between supervised and unsupervised learning",
+        "label": "research"
+    },
+    {
+        "text": "Summarize how GPS navigation technology works",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of compound interest simply",
+        "label": "research"
+    },
+    {
+        "text": "What is the flywheel effect in business strategy",
+        "label": "research"
+    },
+    {
+        "text": "Describe how the human brain processes memories",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a large language model is",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between HTTP and HTTPS",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the principles of agile methodology",
+        "label": "research"
+    },
+    {
+        "text": "Explain how solar panels generate electricity",
+        "label": "research"
+    },
+    {
+        "text": "What is cognitive bias and give common examples",
+        "label": "research"
+    },
+    {
+        "text": "Describe the concept of DevOps briefly",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a recurrent neural network does",
+        "label": "research"
+    },
+    {
+        "text": "What is the prisoner's dilemma in game theory",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the differences between SQL and NoSQL databases",
+        "label": "research"
+    },
+    {
+        "text": "Explain what dark matter is in astrophysics",
+        "label": "research"
+    },
+    {
+        "text": "What is the Turing test and its significance",
+        "label": "research"
+    },
+    {
+        "text": "Describe how mRNA vaccines are developed",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of technical debt in software",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between machine learning and statistics",
+        "label": "research"
+    },
+    {
+        "text": "Summarize how the stock market pricing mechanism works",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of opportunity cost in economics",
+        "label": "research"
+    },
+    {
+        "text": "What is Conway's law in software engineering",
+        "label": "research"
+    },
+    {
+        "text": "Describe the role of mitochondria in cells",
+        "label": "research"
+    },
+    {
+        "text": "Explain what containerization means in computing",
+        "label": "research"
+    },
+    {
+        "text": "What are the main causes of inflation",
+        "label": "research"
+    },
+    {
+        "text": "Summarize how TCP/IP protocol suite works",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of marginal utility in economics",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between AR and VR",
+        "label": "research"
+    },
+    {
+        "text": "Describe how lithium-ion batteries store energy",
+        "label": "research"
+    },
+    {
+        "text": "Explain what supply chain resilience means",
+        "label": "research"
+    },
+    {
+        "text": "What is the attention mechanism in neural networks",
+        "label": "research"
+    },
+    {
+        "text": "Summarize how antivirus software detects malware",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of Occam's razor simply",
+        "label": "research"
+    },
+    {
+        "text": "What is the significance of Moore's law today",
+        "label": "research"
+    },
+    {
+        "text": "Describe how double-entry bookkeeping works",
+        "label": "research"
+    },
+    {
+        "text": "Explain what gradient descent does in machine learning",
+        "label": "research"
+    },
+    {
+        "text": "What are the main types of cloud computing services",
+        "label": "research"
+    },
+    {
+        "text": "Should I invest in index funds or individual stocks",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate ROI for a marketing campaign costing $5000",
+        "label": "finance"
+    },
+    {
+        "text": "What is a good debt-to-equity ratio for startups",
+        "label": "finance"
+    },
+    {
+        "text": "Help me create a monthly budget for my household",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the difference between ETFs and mutual funds",
+        "label": "finance"
+    },
+    {
+        "text": "What is dollar-cost averaging and how does it work",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the financial health of a company with these metrics",
+        "label": "finance"
+    },
+    {
+        "text": "How much should I save monthly for retirement at 30",
+        "label": "finance"
+    },
+    {
+        "text": "What is a cap table and how do I read it",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the break-even point for my new product",
+        "label": "finance"
+    },
+    {
+        "text": "How do venture capital valuations work for startups",
+        "label": "finance"
+    },
+    {
+        "text": "What are the tax implications of selling stock options",
+        "label": "finance"
+    },
+    {
+        "text": "Help me analyze cash flow for a small business",
+        "label": "finance"
+    },
+    {
+        "text": "What is the Sharpe ratio and how is it used",
+        "label": "finance"
+    },
+    {
+        "text": "How should I allocate assets in my 401k portfolio",
+        "label": "finance"
+    },
+    {
+        "text": "Explain how convertible notes work in startup financing",
+        "label": "finance"
+    },
+    {
+        "text": "What financial metrics matter most for SaaS companies",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate net present value for a 5-year investment",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate a real estate investment opportunity",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between revenue and profit margins",
+        "label": "finance"
+    },
+    {
+        "text": "Help me understand Series A funding terms",
+        "label": "finance"
+    },
+    {
+        "text": "What is EBITDA and why do investors care about it",
+        "label": "finance"
+    },
+    {
+        "text": "Create a financial model for a new SaaS startup",
+        "label": "finance"
+    },
+    {
+        "text": "How do I hedge against inflation in my portfolio",
+        "label": "finance"
+    },
+    {
+        "text": "What is the rule of 72 in investing",
+        "label": "finance"
+    },
+    {
+        "text": "Explain how options trading works for beginners",
+        "label": "finance"
+    },
+    {
+        "text": "What is a good customer acquisition cost for SaaS",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate lifetime value of a customer",
+        "label": "finance"
+    },
+    {
+        "text": "What are safe withdrawal rates in retirement planning",
+        "label": "finance"
+    },
+    {
+        "text": "Explain how bonds work as an investment vehicle",
+        "label": "finance"
+    },
+    {
+        "text": "How should a startup structure its equity split",
+        "label": "finance"
+    },
+    {
+        "text": "What financial ratios indicate a company is overvalued",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate how long to pay off $50k in student loans",
+        "label": "finance"
+    },
+    {
+        "text": "What is portfolio rebalancing and when should I do it",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the difference between gross and net margin",
+        "label": "finance"
+    },
+    {
+        "text": "How do I build an emergency fund effectively",
+        "label": "finance"
+    },
+    {
+        "text": "What is the best way to diversify my investment portfolio",
+        "label": "finance"
+    },
+    {
+        "text": "Explain angel investing vs venture capital differences",
+        "label": "finance"
+    },
+    {
+        "text": "How do I read a company's income statement",
+        "label": "finance"
+    },
+    {
+        "text": "What is working capital and why does it matter",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate monthly mortgage payment for a $400k home",
+        "label": "finance"
+    },
+    {
+        "text": "What is accounts receivable turnover ratio",
+        "label": "finance"
+    },
+    {
+        "text": "How do stock buybacks affect company valuation",
+        "label": "finance"
+    },
+    {
+        "text": "What is burn rate and runway for a startup",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the concept of risk-adjusted returns",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate whether to lease or buy equipment",
+        "label": "finance"
+    },
+    {
+        "text": "What is a good price-to-earnings ratio for tech stocks",
+        "label": "finance"
+    },
+    {
+        "text": "Explain how depreciation affects a company's taxes",
+        "label": "finance"
+    },
+    {
+        "text": "How do I structure a freelance business for tax efficiency",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between FIFO and LIFO accounting",
+        "label": "finance"
+    },
+    {
+        "text": "Write a Python function to reverse a linked list",
+        "label": "coding"
+    },
+    {
+        "text": "Debug this JavaScript code throwing undefined errors",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement binary search in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Explain how recursion works with a code example",
+        "label": "coding"
+    },
+    {
+        "text": "Write a SQL query to find duplicate rows in a table",
+        "label": "coding"
+    },
+    {
+        "text": "How do I set up a REST API using Node.js",
+        "label": "coding"
+    },
+    {
+        "text": "Write a React component for a user login form",
+        "label": "coding"
+    },
+    {
+        "text": "How do I connect a Python app to PostgreSQL database",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the difference between async and sync programming",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to flatten a nested JSON object",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement JWT authentication in Express",
+        "label": "coding"
+    },
+    {
+        "text": "Debug this Python code giving an index out of range error",
+        "label": "coding"
+    },
+    {
+        "text": "Write a bash script to automate file backups daily",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a debounce function in JavaScript",
+        "label": "coding"
+    },
+    {
+        "text": "Explain what a closure is in JavaScript with examples",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python script to scrape data from a website",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use Docker to containerize a Node app",
+        "label": "coding"
+    },
+    {
+        "text": "Write a sorting algorithm for a list of objects",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement pagination in a REST API",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the difference between stack and queue data structures",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python class for a simple bank account",
+        "label": "coding"
+    },
+    {
+        "text": "How do I handle errors properly in async JavaScript",
+        "label": "coding"
+    },
+    {
+        "text": "Write a regex pattern to validate email addresses",
+        "label": "coding"
+    },
+    {
+        "text": "How do I optimize a slow SQL query with joins",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the concept of dependency injection in code",
+        "label": "coding"
+    },
+    {
+        "text": "Write unit tests for a user authentication module",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement rate limiting in an API",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to detect palindromes in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Explain what memoization is and when to use it",
+        "label": "coding"
+    },
+    {
+        "text": "How do I create a webhook listener in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to parse and process a CSV file in Python",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement infinite scroll in React",
+        "label": "coding"
+    },
+    {
+        "text": "Debug a memory leak in a Node.js application",
+        "label": "coding"
+    },
+    {
+        "text": "Write an algorithm to detect cycles in a graph",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use environment variables in a Docker container",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to merge two sorted arrays efficiently",
+        "label": "coding"
+    },
+    {
+        "text": "Explain what a promise is in JavaScript",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement search functionality with Elasticsearch",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python decorator to measure function execution time",
+        "label": "coding"
+    },
+    {
+        "text": "How do I set up CI/CD pipeline with GitHub Actions",
+        "label": "coding"
+    },
+    {
+        "text": "Explain how garbage collection works in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to send email using Python smtplib",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a caching layer with Redis",
+        "label": "coding"
+    },
+    {
+        "text": "Write a TypeScript interface for a user profile object",
+        "label": "coding"
+    },
+    {
+        "text": "How do I handle CORS errors in a React Node app",
+        "label": "coding"
+    },
+    {
+        "text": "Write an algorithm for finding the shortest path",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement dark mode toggle in CSS",
+        "label": "coding"
+    },
+    {
+        "text": "Debug a race condition in a concurrent Python program",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to resize and compress images in Python",
+        "label": "coding"
+    },
+    {
+        "text": "How do I structure a large-scale React application",
+        "label": "coding"
+    },
+    {
+        "text": "Analyze this sales dataset and find key trends",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What statistical test should I use for this experiment",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between correlation and causation",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I handle missing values in a dataset",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the best way to visualize time series data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain overfitting and how to prevent it in ML models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform A/B test analysis with statistical significance",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is precision and recall in classification models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I normalize features before training a model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a confusion matrix tells us",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I interpret a p-value in hypothesis testing",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is principal component analysis used for",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I detect outliers in a dataset",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the bias-variance tradeoff in machine learning",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is k-fold cross-validation and why use it",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a recommendation system from scratch",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What metrics should I track for a churn prediction model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between bagging and boosting",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform sentiment analysis on customer reviews",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the ROC curve and AUC metric",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I cluster customer segments using machine learning",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what feature importance means in random forests",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I measure model drift in production ML systems",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the central limit theorem and its applications",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a time series forecasting model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what SHAP values tell us about model predictions",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I calculate cohort retention rates from raw data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is multicollinearity and why is it a problem",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I interpret coefficients in a logistic regression",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what data leakage means in machine learning pipelines",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What sampling methods are best for imbalanced datasets",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I benchmark two machine learning models fairly",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a kernel trick does in SVMs",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I reduce dimensionality for high-dimensional data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is Bayesian inference and when should I use it",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I interpret results from a linear regression model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is transfer learning and when is it useful",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I validate a predictive model on new data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between parametric and non-parametric tests",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I aggregate data from multiple sources for analysis",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is feature engineering and why does it matter",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I create a dashboard to track business KPIs",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what ANOVA is used for in statistics",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use Pandas to clean messy data efficiently",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between L1 and L2 regularization",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I measure statistical power in an experiment",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what embedding vectors represent in NLP",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a fraud detection model for transactions",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What are the best practices for data pipeline design",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use SQL window functions for data analysis",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I automate sending weekly reports via email",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to sync Salesforce and HubSpot contacts",
+        "label": "automation"
+    },
+    {
+        "text": "How do I set up a Zapier automation for lead capture",
+        "label": "automation"
+    },
+    {
+        "text": "Create an API integration between Slack and Jira",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate social media posting with Make.com",
+        "label": "automation"
+    },
+    {
+        "text": "Build a script to auto-tag support tickets by category",
+        "label": "automation"
+    },
+    {
+        "text": "How do I trigger a webhook on form submission",
+        "label": "automation"
+    },
+    {
+        "text": "Automate invoice generation when a deal is closed",
+        "label": "automation"
+    },
+    {
+        "text": "How do I set up an automated onboarding email sequence",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to auto-assign leads based on location",
+        "label": "automation"
+    },
+    {
+        "text": "How do I connect Google Sheets to a REST API",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to backup databases every night",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use n8n to orchestrate a multi-step workflow",
+        "label": "automation"
+    },
+    {
+        "text": "Build an integration between Stripe and a CRM system",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate user permission changes in bulk",
+        "label": "automation"
+    },
+    {
+        "text": "Create a bot to monitor website uptime and alert me",
+        "label": "automation"
+    },
+    {
+        "text": "How do I schedule Python scripts to run automatically",
+        "label": "automation"
+    },
+    {
+        "text": "Build a pipeline to move data from API to data warehouse",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate Slack notifications for deployment events",
+        "label": "automation"
+    },
+    {
+        "text": "Create an integration between calendars and project management tools",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Airflow to schedule data pipeline jobs",
+        "label": "automation"
+    },
+    {
+        "text": "Build a script to auto-respond to common support emails",
+        "label": "automation"
+    },
+    {
+        "text": "How do I integrate payment gateway with order management",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automated report that pulls data from multiple APIs",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate user data deletion for GDPR compliance",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to automatically resize uploaded images",
+        "label": "automation"
+    },
+    {
+        "text": "How do I chain multiple API calls in a single workflow",
+        "label": "automation"
+    },
+    {
+        "text": "Create automation to sync product inventory across platforms",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use cron jobs to automate server maintenance tasks",
+        "label": "automation"
+    },
+    {
+        "text": "Build an alert system for anomalies in application logs",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate data entry from emails into a spreadsheet",
+        "label": "automation"
+    },
+    {
+        "text": "Create workflow to auto-generate meeting summaries from transcripts",
+        "label": "automation"
+    },
+    {
+        "text": "How do I set up automated testing in a deployment pipeline",
+        "label": "automation"
+    },
+    {
+        "text": "Build a notification system for real-time stock price changes",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate customer segmentation in a CRM",
+        "label": "automation"
+    },
+    {
+        "text": "Create an integration to sync GitHub issues with Trello",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate employee leave approval workflow",
+        "label": "automation"
+    },
+    {
+        "text": "Build a pipeline to scrape and store competitor pricing daily",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate certificate renewal for SSL certificates",
+        "label": "automation"
+    },
+    {
+        "text": "Create an ETL pipeline to transform and load raw data",
+        "label": "automation"
+    },
+    {
+        "text": "How do I orchestrate microservices using an event-driven approach",
+        "label": "automation"
+    },
+    {
+        "text": "Build a bot to post daily standups in Slack automatically",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate sending birthday messages to customers",
+        "label": "automation"
+    },
+    {
+        "text": "Create workflow for automated contract approval routing",
+        "label": "automation"
+    },
+    {
+        "text": "How do I connect IoT sensor data to a cloud platform",
+        "label": "automation"
+    },
+    {
+        "text": "Build an automated job application tracking spreadsheet",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate scaling cloud resources based on traffic",
+        "label": "automation"
+    },
+    {
+        "text": "Create a system to auto-label GitHub pull requests by size",
+        "label": "automation"
+    },
+    {
+        "text": "How do I set up automated data quality checks in a pipeline",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to consolidate reports from multiple departments",
+        "label": "automation"
+    },
+    {
+        "text": "Hey, how are you doing today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a funny joke about programmers",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think about the meaning of life",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you be my friend and just chat",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your favorite type of music",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something interesting I probably don't know",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am feeling bored, can we talk",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you prefer summer or winter weather",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is a good movie to watch tonight",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a fun fact about space exploration",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would you do if you were human for a day",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you think aliens exist somewhere in the universe",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most beautiful place on Earth",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you tell me a short bedtime story",
+        "label": "general_chat"
+    },
+    {
+        "text": "What are your thoughts on time travel",
+        "label": "general_chat"
+    },
+    {
+        "text": "I just finished a hard day at work, how are you",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a riddle that will make me think",
+        "label": "general_chat"
+    },
+    {
+        "text": "What superpower would you choose if you could",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can we play a word association game together",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think is the greatest invention ever",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something funny to cheer me up",
+        "label": "general_chat"
+    },
+    {
+        "text": "Hi there, just wanted to say hello today",
+        "label": "general_chat"
+    },
+    {
+        "text": "What kind of books do you enjoy reading",
+        "label": "general_chat"
+    },
+    {
+        "text": "If you could travel anywhere, where would you go",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you share a quote that inspires you",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think the future will look like in 2050",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you think robots will ever replace human creativity",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the best piece of advice you would give someone",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me an interesting story from ancient history",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your opinion on pineapple on pizza",
+        "label": "general_chat"
+    },
+    {
+        "text": "I just got a promotion, I want to celebrate",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you be sarcastic and funny with me",
+        "label": "general_chat"
+    },
+    {
+        "text": "What are some fun things to do on a rainy day",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you ever get tired of answering questions",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would be the perfect day for you",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a joke that is safe for kids",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am having trouble sleeping, any random thoughts",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the weirdest dream you can imagine",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can we debate whether hot dogs are sandwiches",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most underrated food in your opinion",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a random fun trivia question",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the best way to spend a Sunday morning",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you think cats or dogs make better pets",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you make up a silly poem about coffee",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would you name your pet if you had one",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a two-sentence horror story",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your go-to icebreaker at a party",
+        "label": "general_chat"
+    },
+    {
+        "text": "If you could have dinner with anyone who would it be",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you think chess or poker requires more skill",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is one thing that always makes you laugh",
+        "label": "general_chat"
+    }
+]

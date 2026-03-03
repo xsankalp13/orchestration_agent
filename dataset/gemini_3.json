@@ -1,0 +1,282 @@
+[
+    {
+        "text": "Draft a quick welcome email for new SaaS platform subscribers.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a persuasive Facebook ad copy for a fitness app.",
+        "label": "writer"
+    },
+    {
+        "text": "Create a short author bio for my tech startup blog.",
+        "label": "writer"
+    },
+    {
+        "text": "Compose an apology email to customers regarding the recent outage.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a catchy landing page headline for a productivity tool.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a concise summary of our new B2B consulting services.",
+        "label": "writer"
+    },
+    {
+        "text": "Create an Instagram caption about overcoming Monday morning burnout.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short promotional SMS for our weekend flash sale.",
+        "label": "writer"
+    },
+    {
+        "text": "Formulate a compelling call to action for a webinar registration.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a professional LinkedIn connection request to a potential mentor.",
+        "label": "writer"
+    },
+    {
+        "text": "Explain the primary function of mitochondria in animal cells.",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the major philosophical themes of modern existentialism.",
+        "label": "research"
+    },
+    {
+        "text": "How does a mechanical watch escapement mechanism actually work?",
+        "label": "research"
+    },
+    {
+        "text": "What were the main economic drivers of the Industrial Revolution?",
+        "label": "research"
+    },
+    {
+        "text": "Describe the lifecycle of a typical low-mass star briefly.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the core differences between deductive and inductive reasoning.",
+        "label": "research"
+    },
+    {
+        "text": "What are the physiological effects of adrenaline on the human body?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the overarching plot of the epic poem Beowulf.",
+        "label": "research"
+    },
+    {
+        "text": "Explain how GPS satellites calculate an exact position on Earth.",
+        "label": "research"
+    },
+    {
+        "text": "What are the key defining principles of the Agile methodology?",
+        "label": "research"
+    },
+    {
+        "text": "How do I calculate the depreciation of commercial office equipment?",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the core difference between marginal and effective tax rates.",
+        "label": "finance"
+    },
+    {
+        "text": "What is a healthy profit margin for a boutique retail store?",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the general pros and cons of buying Treasury bonds now.",
+        "label": "finance"
+    },
+    {
+        "text": "How should a freelancer structure their monthly income and budget?",
+        "label": "finance"
+    },
+    {
+        "text": "What are the specific financial risks of using leverage in crypto?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the estimated overhead costs for a mobile app startup.",
+        "label": "finance"
+    },
+    {
+        "text": "Explain how a reverse stock split affects current business shareholders.",
+        "label": "finance"
+    },
+    {
+        "text": "What is the rule of 72 in personal finance investing?",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate the liquidity ratio of a potential acquisition?",
+        "label": "finance"
+    },
+    {
+        "text": "Write a simple Python function to parse a standard JSON file.",
+        "label": "coding"
+    },
+    {
+        "text": "Why is my asynchronous JavaScript fetch request continually returning undefined?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the average time complexity of the quicksort sorting algorithm.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I properly setup a virtual environment in Python 3?",
+        "label": "coding"
+    },
+    {
+        "text": "Write a CSS rule to create a smooth button hover transition.",
+        "label": "coding"
+    },
+    {
+        "text": "What is the primary purpose of the virtual DOM in React?",
+        "label": "coding"
+    },
+    {
+        "text": "Show me how to safely escape direct user input in PHP.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I write a recursive function to calculate mathematical factorials?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the fundamental difference between Git merge and Git rebase.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a quick AWS CLI command to list all S3 buckets.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I handle imbalanced classes in a classification dataset?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between Type I and Type II statistical errors.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the absolute best way to visualize monthly customer churn?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I accurately calculate the variance of a sample in Excel?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of principal component analysis for feature extraction.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What does a high R-squared value indicate in a regression model?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I detect anomalies in a real-time server log dataset?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the basic intuition behind the gradient descent optimization algorithm.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the core difference between structured and unstructured database data?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I efficiently create a box plot using the Seaborn library?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Set up an automation to log Typeform survey responses into Airtable.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I trigger an AWS Lambda function from an S3 upload?",
+        "label": "automation"
+    },
+    {
+        "text": "Explain exactly how to use webhooks to connect Stripe with Discord.",
+        "label": "automation"
+    },
+    {
+        "text": "Automate the creation of weekly engineering Jira reports using Zapier.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I quickly configure a basic CI/CD pipeline in GitLab?",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow to send a Twilio SMS on new Shopify orders.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the business benefits of using Ansible for server configuration management.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I write a simple Dockerfile to containerize a Node app?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a server cron job to automatically delete temporary log files.",
+        "label": "automation"
+    },
+    {
+        "text": "Automate adding new Eventbrite event attendees to a Mailchimp audience list.",
+        "label": "automation"
+    },
+    {
+        "text": "Good afternoon! How are things going in your digital world today?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a hilarious knock-knock joke about a piece of fruit.",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your absolute favorite type of weather to experience outside?",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am feeling a bit tired today, do you have any encouragement?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Just wanted to chat about my favorite retro video games today.",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think is the best fictional superpower to possess?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a highly fun trivia fact about a completely random country.",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you try to guess what I had for breakfast this morning?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you ever get bored answering all these different user questions?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Thanks for all your help earlier, I really appreciate it buddy!",
+        "label": "general_chat"
+    }
+]

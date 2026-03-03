@@ -1,0 +1,842 @@
+[
+    {
+        "text": "Write tweet announcing new AI startup launch",
+        "label": "writer"
+    },
+    {
+        "text": "Create slogan for eco friendly detergent",
+        "label": "writer"
+    },
+    {
+        "text": "Draft product description for smart thermostat",
+        "label": "writer"
+    },
+    {
+        "text": "Write Instagram caption for beach sunset",
+        "label": "writer"
+    },
+    {
+        "text": "Create tagline for task management app",
+        "label": "writer"
+    },
+    {
+        "text": "Write LinkedIn post about startup culture",
+        "label": "writer"
+    },
+    {
+        "text": "Draft welcome email for new subscribers",
+        "label": "writer"
+    },
+    {
+        "text": "Write ad copy for yoga classes",
+        "label": "writer"
+    },
+    {
+        "text": "Create blog headline about remote productivity",
+        "label": "writer"
+    },
+    {
+        "text": "Write YouTube description for Python tutorial",
+        "label": "writer"
+    },
+    {
+        "text": "Write tweet promoting productivity tips",
+        "label": "writer"
+    },
+    {
+        "text": "Create slogan for organic snack brand",
+        "label": "writer"
+    },
+    {
+        "text": "Draft product description for bluetooth speaker",
+        "label": "writer"
+    },
+    {
+        "text": "Write Instagram caption for coffee photo",
+        "label": "writer"
+    },
+    {
+        "text": "Create tagline for finance tracking app",
+        "label": "writer"
+    },
+    {
+        "text": "Write short blog intro about artificial intelligence",
+        "label": "writer"
+    },
+    {
+        "text": "Draft promotional email for SaaS launch",
+        "label": "writer"
+    },
+    {
+        "text": "Write ad copy for online coding course",
+        "label": "writer"
+    },
+    {
+        "text": "Create catchy headline for marketing campaign",
+        "label": "writer"
+    },
+    {
+        "text": "Write product description for gaming mouse",
+        "label": "writer"
+    },
+    {
+        "text": "Write tweet announcing product update",
+        "label": "writer"
+    },
+    {
+        "text": "Create slogan for travel booking startup",
+        "label": "writer"
+    },
+    {
+        "text": "Draft landing page copy for CRM tool",
+        "label": "writer"
+    },
+    {
+        "text": "Write Instagram caption for hiking photo",
+        "label": "writer"
+    },
+    {
+        "text": "Create tagline for meditation app",
+        "label": "writer"
+    },
+    {
+        "text": "Write LinkedIn post celebrating company milestone",
+        "label": "writer"
+    },
+    {
+        "text": "Draft email promoting weekend sale",
+        "label": "writer"
+    },
+    {
+        "text": "Write ad copy for fitness tracking app",
+        "label": "writer"
+    },
+    {
+        "text": "Create blog title about startup funding",
+        "label": "writer"
+    },
+    {
+        "text": "Write YouTube description for marketing tips",
+        "label": "writer"
+    },
+    {
+        "text": "Explain how neural networks learn patterns",
+        "label": "research"
+    },
+    {
+        "text": "What is blockchain technology simply explained",
+        "label": "research"
+    },
+    {
+        "text": "Summarize benefits of hybrid work model",
+        "label": "research"
+    },
+    {
+        "text": "Explain difference between SQL and NoSQL databases",
+        "label": "research"
+    },
+    {
+        "text": "What factors cause inflation in economies",
+        "label": "research"
+    },
+    {
+        "text": "Describe how solar energy generates electricity",
+        "label": "research"
+    },
+    {
+        "text": "Explain basics of supervised machine learning",
+        "label": "research"
+    },
+    {
+        "text": "Why do startups fail during early stages",
+        "label": "research"
+    },
+    {
+        "text": "Explain cloud computing for beginners",
+        "label": "research"
+    },
+    {
+        "text": "What is product market fit meaning",
+        "label": "research"
+    },
+    {
+        "text": "Explain generative AI in simple terms",
+        "label": "research"
+    },
+    {
+        "text": "What is edge computing concept",
+        "label": "research"
+    },
+    {
+        "text": "Explain SaaS business model advantages",
+        "label": "research"
+    },
+    {
+        "text": "How recommendation systems work online",
+        "label": "research"
+    },
+    {
+        "text": "Explain APIs for non technical people",
+        "label": "research"
+    },
+    {
+        "text": "Why data privacy matters online",
+        "label": "research"
+    },
+    {
+        "text": "Explain internet of things devices",
+        "label": "research"
+    },
+    {
+        "text": "How search engines rank websites",
+        "label": "research"
+    },
+    {
+        "text": "Explain agile development methodology",
+        "label": "research"
+    },
+    {
+        "text": "What is digital transformation in business",
+        "label": "research"
+    },
+    {
+        "text": "Explain machine learning training process",
+        "label": "research"
+    },
+    {
+        "text": "What causes economic recession cycles",
+        "label": "research"
+    },
+    {
+        "text": "Explain difference between AI and machine learning",
+        "label": "research"
+    },
+    {
+        "text": "How chatbots work in customer support",
+        "label": "research"
+    },
+    {
+        "text": "Explain blockchain mining process",
+        "label": "research"
+    },
+    {
+        "text": "What is open source software",
+        "label": "research"
+    },
+    {
+        "text": "Explain role of data in AI",
+        "label": "research"
+    },
+    {
+        "text": "Why companies adopt cloud platforms",
+        "label": "research"
+    },
+    {
+        "text": "Explain concept of network latency",
+        "label": "research"
+    },
+    {
+        "text": "How recommendation algorithms improve engagement",
+        "label": "research"
+    },
+    {
+        "text": "Calculate ROI for digital marketing campaign",
+        "label": "finance"
+    },
+    {
+        "text": "Should beginners invest in index funds",
+        "label": "finance"
+    },
+    {
+        "text": "Explain diversification strategy in investing",
+        "label": "finance"
+    },
+    {
+        "text": "Create simple monthly household budget",
+        "label": "finance"
+    },
+    {
+        "text": "Compare ETFs with mutual funds",
+        "label": "finance"
+    },
+    {
+        "text": "Estimate valuation of early stage startup",
+        "label": "finance"
+    },
+    {
+        "text": "Plan retirement savings for age thirty",
+        "label": "finance"
+    },
+    {
+        "text": "Explain compound interest growth example",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze risks of cryptocurrency investments",
+        "label": "finance"
+    },
+    {
+        "text": "Tips for reducing monthly living expenses",
+        "label": "finance"
+    },
+    {
+        "text": "How to build emergency savings fund",
+        "label": "finance"
+    },
+    {
+        "text": "Explain dollar cost averaging investing",
+        "label": "finance"
+    },
+    {
+        "text": "Should startups raise venture capital",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate profit margin from revenue",
+        "label": "finance"
+    },
+    {
+        "text": "Explain concept of financial independence",
+        "label": "finance"
+    },
+    {
+        "text": "How to track personal spending",
+        "label": "finance"
+    },
+    {
+        "text": "Compare savings account and fixed deposit",
+        "label": "finance"
+    },
+    {
+        "text": "Explain basics of stock market",
+        "label": "finance"
+    },
+    {
+        "text": "Best strategy to save salary monthly",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze SaaS recurring revenue model",
+        "label": "finance"
+    },
+    {
+        "text": "How to plan budget for small business",
+        "label": "finance"
+    },
+    {
+        "text": "Explain inflation impact on savings",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate startup runway from burn rate",
+        "label": "finance"
+    },
+    {
+        "text": "Should I invest in dividend stocks",
+        "label": "finance"
+    },
+    {
+        "text": "Explain difference between revenue and profit",
+        "label": "finance"
+    },
+    {
+        "text": "Tips for managing credit card debt",
+        "label": "finance"
+    },
+    {
+        "text": "Explain asset allocation strategy",
+        "label": "finance"
+    },
+    {
+        "text": "How to evaluate startup investment opportunity",
+        "label": "finance"
+    },
+    {
+        "text": "Compare active and passive investing",
+        "label": "finance"
+    },
+    {
+        "text": "Explain concept of net worth",
+        "label": "finance"
+    },
+    {
+        "text": "Write Python function reversing string",
+        "label": "coding"
+    },
+    {
+        "text": "Fix JavaScript promise rejection error",
+        "label": "coding"
+    },
+    {
+        "text": "Explain recursion using simple example",
+        "label": "coding"
+    },
+    {
+        "text": "Create REST API using Node Express",
+        "label": "coding"
+    },
+    {
+        "text": "Debug segmentation fault in C++",
+        "label": "coding"
+    },
+    {
+        "text": "Parse JSON file using Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write SQL query selecting top customers",
+        "label": "coding"
+    },
+    {
+        "text": "Optimize slow Python loop performance",
+        "label": "coding"
+    },
+    {
+        "text": "Create login form using React",
+        "label": "coding"
+    },
+    {
+        "text": "Explain time complexity of binary search",
+        "label": "coding"
+    },
+    {
+        "text": "Write Python script reading CSV file",
+        "label": "coding"
+    },
+    {
+        "text": "Explain async await in JavaScript",
+        "label": "coding"
+    },
+    {
+        "text": "Create Flask API endpoint example",
+        "label": "coding"
+    },
+    {
+        "text": "Debug null pointer exception Java",
+        "label": "coding"
+    },
+    {
+        "text": "Explain object oriented programming basics",
+        "label": "coding"
+    },
+    {
+        "text": "Write Bash script backing up files",
+        "label": "coding"
+    },
+    {
+        "text": "How to deploy Node application",
+        "label": "coding"
+    },
+    {
+        "text": "Create Dockerfile for Python service",
+        "label": "coding"
+    },
+    {
+        "text": "Explain Git branching workflow",
+        "label": "coding"
+    },
+    {
+        "text": "Write algorithm checking palindrome string",
+        "label": "coding"
+    },
+    {
+        "text": "Create React component displaying list",
+        "label": "coding"
+    },
+    {
+        "text": "Explain difference between stack and queue",
+        "label": "coding"
+    },
+    {
+        "text": "Write Python code sorting dictionary",
+        "label": "coding"
+    },
+    {
+        "text": "Fix CSS layout breaking issue",
+        "label": "coding"
+    },
+    {
+        "text": "Explain pointers in C programming",
+        "label": "coding"
+    },
+    {
+        "text": "Create API authentication using JWT",
+        "label": "coding"
+    },
+    {
+        "text": "Write SQL query joining two tables",
+        "label": "coding"
+    },
+    {
+        "text": "Explain dynamic programming concept",
+        "label": "coding"
+    },
+    {
+        "text": "Create simple chatbot using Python",
+        "label": "coding"
+    },
+    {
+        "text": "Debug memory leak in C program",
+        "label": "coding"
+    },
+    {
+        "text": "Explain overfitting in machine learning",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How to normalize dataset values",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Interpret confusion matrix results",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is p value in statistics",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain clustering algorithms simply",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Detect outliers in dataset",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Difference between mean and median",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain regression model assumptions",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Visualize time series data trends",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Evaluate classification accuracy metrics",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain feature engineering process",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How to split dataset training testing",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain ROC curve meaning",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Interpret correlation coefficient value",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Handle missing values in dataset",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain principal component analysis",
+        "label": "data_analysis"
+    },
+    {
+        "text": "When to use decision trees",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain gradient boosting algorithm",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is cross validation technique",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Interpret regression coefficient values",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain bias variance tradeoff",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How to evaluate clustering quality",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain confusion matrix precision recall",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Visualize dataset using scatter plot",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain logistic regression model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How to scale features for models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain time series forecasting basics",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Detect multicollinearity in dataset",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain K means clustering process",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Interpret histogram data distribution",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Automate email alerts from Google Sheets",
+        "label": "automation"
+    },
+    {
+        "text": "Create Slack and Trello workflow",
+        "label": "automation"
+    },
+    {
+        "text": "Trigger webhook after form submission",
+        "label": "automation"
+    },
+    {
+        "text": "Sync Airtable database with CRM",
+        "label": "automation"
+    },
+    {
+        "text": "Schedule daily report using API",
+        "label": "automation"
+    },
+    {
+        "text": "Automate invoice generation process",
+        "label": "automation"
+    },
+    {
+        "text": "Connect Notion database with Slack",
+        "label": "automation"
+    },
+    {
+        "text": "Build Zapier workflow capturing leads",
+        "label": "automation"
+    },
+    {
+        "text": "Automate daily backup to cloud storage",
+        "label": "automation"
+    },
+    {
+        "text": "Send SMS notifications using API",
+        "label": "automation"
+    },
+    {
+        "text": "Auto post tweets from RSS feed",
+        "label": "automation"
+    },
+    {
+        "text": "Trigger Slack alert when server down",
+        "label": "automation"
+    },
+    {
+        "text": "Sync Google Sheets data with database",
+        "label": "automation"
+    },
+    {
+        "text": "Automate CRM lead assignment workflow",
+        "label": "automation"
+    },
+    {
+        "text": "Create webhook for payment success event",
+        "label": "automation"
+    },
+    {
+        "text": "Schedule automated database backups nightly",
+        "label": "automation"
+    },
+    {
+        "text": "Auto generate PDF invoices",
+        "label": "automation"
+    },
+    {
+        "text": "Integrate Stripe payments with Slack alerts",
+        "label": "automation"
+    },
+    {
+        "text": "Automate support ticket creation",
+        "label": "automation"
+    },
+    {
+        "text": "Send daily analytics report email",
+        "label": "automation"
+    },
+    {
+        "text": "Trigger workflow after new signup",
+        "label": "automation"
+    },
+    {
+        "text": "Sync Shopify orders with spreadsheet",
+        "label": "automation"
+    },
+    {
+        "text": "Auto notify team on new lead",
+        "label": "automation"
+    },
+    {
+        "text": "Schedule cron job sending reports",
+        "label": "automation"
+    },
+    {
+        "text": "Create automation moving files to cloud",
+        "label": "automation"
+    },
+    {
+        "text": "Connect CRM with email marketing tool",
+        "label": "automation"
+    },
+    {
+        "text": "Automate customer onboarding emails",
+        "label": "automation"
+    },
+    {
+        "text": "Send Slack notification for deployment",
+        "label": "automation"
+    },
+    {
+        "text": "Trigger webhook when database updated",
+        "label": "automation"
+    },
+    {
+        "text": "Sync contacts between apps automatically",
+        "label": "automation"
+    },
+    {
+        "text": "Tell me a funny programming joke",
+        "label": "general_chat"
+    },
+    {
+        "text": "Good morning how are you",
+        "label": "general_chat"
+    },
+    {
+        "text": "What are you doing today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Recommend a movie for tonight",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you like drinking coffee",
+        "label": "general_chat"
+    },
+    {
+        "text": "I feel bored today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Let us talk about startups",
+        "label": "general_chat"
+    },
+    {
+        "text": "Share an interesting fun fact",
+        "label": "general_chat"
+    },
+    {
+        "text": "Hello assistant nice to meet you",
+        "label": "general_chat"
+    },
+    {
+        "text": "How was your day",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something interesting",
+        "label": "general_chat"
+    },
+    {
+        "text": "Any good productivity tips today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Recommend a good book",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your favorite tech topic",
+        "label": "general_chat"
+    },
+    {
+        "text": "Let's have a casual conversation",
+        "label": "general_chat"
+    },
+    {
+        "text": "Good evening assistant",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you enjoy talking with people",
+        "label": "general_chat"
+    },
+    {
+        "text": "Share a random fun fact",
+        "label": "general_chat"
+    },
+    {
+        "text": "What movie should I watch",
+        "label": "general_chat"
+    },
+    {
+        "text": "Let's chat for a bit",
+        "label": "general_chat"
+    },
+    {
+        "text": "How are you feeling today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a quick joke",
+        "label": "general_chat"
+    },
+    {
+        "text": "Any fun trivia today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you like technology",
+        "label": "general_chat"
+    },
+    {
+        "text": "Hello how is everything",
+        "label": "general_chat"
+    },
+    {
+        "text": "Let's talk about AI",
+        "label": "general_chat"
+    },
+    {
+        "text": "Suggest a weekend activity",
+        "label": "general_chat"
+    },
+    {
+        "text": "What should I do today",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something funny",
+        "label": "general_chat"
+    },
+    {
+        "text": "Hi there assistant",
+        "label": "general_chat"
+    }
+]

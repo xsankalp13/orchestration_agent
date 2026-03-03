@@ -1,0 +1,562 @@
+[
+    {
+        "text": "Draft a persuasive email to convince investors to fund our startup.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short poem about the changing seasons for a greeting card.",
+        "label": "writer"
+    },
+    {
+        "text": "Create an outline for an ebook about personal branding on social media.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a captivating headline for an article about artificial intelligence.",
+        "label": "writer"
+    },
+    {
+        "text": "Generate a polite rejection letter to an unsuccessful job applicant.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a script for a short radio ad for a car dealership.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a catchy tagline for a new brand of running shoes.",
+        "label": "writer"
+    },
+    {
+        "text": "Compose a heartfelt thank you note to a loyal customer.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a brief overview of our company mission and vision statement.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a blog post about the benefits of a plant-based diet.",
+        "label": "writer"
+    },
+    {
+        "text": "Create a social media calendar with ideas for the upcoming month.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short story about a detective solving a complex mystery.",
+        "label": "writer"
+    },
+    {
+        "text": "Generate a list of creative names for a new local coffee shop.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a press release announcing our company's latest software update.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a persuasive essay arguing for increased funding for public schools.",
+        "label": "writer"
+    },
+    {
+        "text": "Compose an engaging introduction for a newsletter about personal finance.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short product review for a new smart home device.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a brief bio for a freelance graphic designer portfolio website.",
+        "label": "writer"
+    },
+    {
+        "text": "Create an enticing menu description for a new vegan restaurant dish.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a catchy title for a YouTube video about cheap travel hacks.",
+        "label": "writer"
+    },
+    {
+        "text": "Explain the difference between nuclear fission and nuclear fusion clearly.",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the main principles of Stoicism and its modern applications.",
+        "label": "research"
+    },
+    {
+        "text": "What are the key factors that led to the fall of Rome?",
+        "label": "research"
+    },
+    {
+        "text": "Describe the process of cellular respiration in a step-by-step manner.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of universal basic income and its potential impacts.",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the plot of George Orwell's novel Nineteen Eighty-Four briefly.",
+        "label": "research"
+    },
+    {
+        "text": "What is the significance of the discovery of the Higgs boson?",
+        "label": "research"
+    },
+    {
+        "text": "Explain the theory of relativity using simple, everyday examples.",
+        "label": "research"
+    },
+    {
+        "text": "Describe the different stages of the water cycle in detail.",
+        "label": "research"
+    },
+    {
+        "text": "What are the main differences between a virus and a bacterium?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the history of the feminist movement in the twentieth century.",
+        "label": "research"
+    },
+    {
+        "text": "Explain how a blockchain works and its applications beyond cryptocurrency.",
+        "label": "research"
+    },
+    {
+        "text": "Describe the basic structure and primary function of the human eye.",
+        "label": "research"
+    },
+    {
+        "text": "What are the primary causes and economic consequences of global deforestation?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the key events and outcomes of the American Civil War.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of natural selection and its role in evolution.",
+        "label": "research"
+    },
+    {
+        "text": "Describe the different types of renewable energy sources available today.",
+        "label": "research"
+    },
+    {
+        "text": "What is the greenhouse effect and how does it impact the climate?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the main arguments for and against a four day workweek.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the psychological concept of cognitive dissonance with practical examples.",
+        "label": "research"
+    },
+    {
+        "text": "How can I improve my credit score effectively in the next six months?",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the potential financial risks of starting a new restaurant business.",
+        "label": "finance"
+    },
+    {
+        "text": "What are the pros and cons of investing heavily in commercial real estate?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the monthly mortgage payment for a 300k loan at five percent.",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the core differences between a traditional IRA and a Roth IRA.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I create a financial plan for my child's college education?",
+        "label": "finance"
+    },
+    {
+        "text": "What are the best strategies for paying off high-interest credit card debt?",
+        "label": "finance"
+    },
+    {
+        "text": "Evaluate the financial health of a company based on its recent balance sheet.",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the concept of asset allocation and its importance in smart investing.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I choose the right index fund for my retirement portfolio?",
+        "label": "finance"
+    },
+    {
+        "text": "What are the typical tax implications of inheriting a large sum of money?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the projected breakeven point for our upcoming new product launch.",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the difference between a stock dividend yield and its payout ratio.",
+        "label": "finance"
+    },
+    {
+        "text": "How can I negotiate a higher starting salary during a job interview?",
+        "label": "finance"
+    },
+    {
+        "text": "What are the long term financial benefits of leasing versus buying a car?",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the impact of rising inflation on long-term savings and equity investments.",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the concept of short selling and its associated market risks.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I read and understand a publicly traded company income statement?",
+        "label": "finance"
+    },
+    {
+        "text": "What are the best ways to protect my investments from extreme market volatility?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the net present value of this potential SaaS business project.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I reverse a string in Python without using built-in functions?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the difference between synchronous and asynchronous programming in simple terms.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a bash script to automate backing up a specific local directory.",
+        "label": "coding"
+    },
+    {
+        "text": "Debug this React component that is not updating its state variables correctly.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I connect to a MongoDB database using Mongoose in Nodejs?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the concept of object-oriented programming to a complete code beginner.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a SQL query to find the second highest employee salary in a table.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a standard binary search algorithm in C++?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the purpose of Docker and how it simplifies software deployment.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a HTML snippet to create a basic user form with simple validation.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I properly resolve a complex merge conflict in Git?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the fundamental difference between a list and a tuple in Python.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a JavaScript function to check if a given string is a palindrome.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use regular expressions to extract valid email addresses from text?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the concept of RESTful APIs and their most common HTTP methods.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a reusable CSS class to create a responsive web grid layout.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I handle exceptions and runtime errors in a Java application?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the MVC architecture pattern and its benefits in modern web development.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python program to generate the Fibonacci sequence up to n terms.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use an API key securely in a client side application?",
+        "label": "coding"
+    },
+    {
+        "text": "How do I calculate the standard deviation of a massive dataset in Excel?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between causation and correlation with clear statistical examples.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What are the best ways to visualize a large, multi-dimensional dataset effectively?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform a t-test in R to compare two distinct sample means?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the problem of overfitting in deep learning and machine learning models.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the primary difference between a simple bar chart and a histogram?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use pandas in Python to clean and preprocess raw text data?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the k-means clustering algorithm and its typical business applications.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What are the most vital key metrics to track for a growing e-commerce website?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform a sentiment analysis on a dataset of recent customer reviews?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of cross-validation when evaluating supervised machine learning models.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between utilizing primary and secondary data sources?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a simple recommendation system using basic collaborative filtering?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of a confidence interval in academic statistical analysis.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What are the absolute best tools for creating interactive business data dashboards?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I identify and handle severe multicollinearity in a linear regression model?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the statistical difference between a continuous and a discrete variable.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is a time series analysis and how is it used for demand forecasting?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I evaluate the performance of a classification model using ROC curves?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of dimensionality reduction and its benefits for large datasets.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Automate sending a Slack message whenever a new GitHub issue is created.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the concept of robotic process automation and its core business benefits.",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a workflow to automatically generate PDF invoices from new Stripe payments.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use IFTTT to control my smart home devices with voice commands?",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to automatically save incoming Gmail attachments to my Dropbox.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the architectural difference between a push webhook and a polling API.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate the deployment of my static website using GitHub Actions?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a system to automatically send onboarding welcome emails to new subscribers.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Make to connect different enterprise cloud applications seamlessly?",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to automatically post newly published blog articles to LinkedIn.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the distinct benefits of infrastructure as code using tools like Terraform.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automatically track my daily freelance working hours in a Google Sheet?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a workflow to automatically create Zendesk support tickets from negative tweets.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use a standard cron expression to schedule a weekly database backup?",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to automatically sync new contacts between Mailchimp and Salesforce.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the vital role of an API gateway in a modern microservices architecture.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automatically extract text data from a PDF and save to a database?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a monitoring system to automatically notify me when my website goes down.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate the UI testing of my software application using Selenium?",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to automatically translate new customer support tickets into English.",
+        "label": "automation"
+    },
+    {
+        "text": "What are your exciting plans for the upcoming weekend this time?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you tell me a short bedtime story about a brave knight and a dragon?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Good evening friend! How was your day today at work?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you prefer drinking hot coffee or iced tea in the early morning?",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the ultimate meaning of life, the vast universe, and everything else?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you write me a quick little song about the magic of friendship?",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am feeling a bit sad today, can you tell a joke to cheer me up?",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your absolute favorite season of the year and why do you love it?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a highly interesting fun fact about outer space that I probably do not know.",
+        "label": "general_chat"
+    },
+    {
+        "text": "If you could magically travel anywhere in the world right now, where would you go?",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the very best way to relax and unwind after a long, stressful day?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you give me some helpful advice on how to be far more productive?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Hello there! It is so very nice to finally meet you today.",
+        "label": "general_chat"
+    },
+    {
+        "text": "What are your personal thoughts on the impending future of artificial intelligence?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a clever brain riddle and let me try to guess the right answer.",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the absolute most interesting thing you have learned recently this week?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you help me actively practice my basic Spanish conversational speaking skills?",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am so bored right now, do you have any good suggestions for fun indoor activities?",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your favorite specific genre of music to listen to when working?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Farewell for now! I sincerely hope we can chat again very soon.",
+        "label": "general_chat"
+    }
+]

@@ -1,0 +1,4 @@
+pandas
+ipykernel
+torch
+scikit-learn

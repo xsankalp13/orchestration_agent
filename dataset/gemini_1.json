@@ -1,0 +1,282 @@
+[
+    {
+        "text": "Draft a short blog post about AI trends in 2026.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a punchy tweet about the benefits of remote work.",
+        "label": "writer"
+    },
+    {
+        "text": "Create a product description for a sustainable water bottle.",
+        "label": "writer"
+    },
+    {
+        "text": "Compose a marketing email for a new SaaS launch.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a funny caption for a photo of a sleeping kitten.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a LinkedIn post discussing leadership challenges in tech.",
+        "label": "writer"
+    },
+    {
+        "text": "Create a catchy slogan for a vegan bakery startup.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a brief intro for a podcast about space exploration.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a press release for a local charity event.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a meta description for a data science course page.",
+        "label": "writer"
+    },
+    {
+        "text": "Explain how photosynthesis works in simple terms for a student.",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the history of the Great Wall of China briefly.",
+        "label": "research"
+    },
+    {
+        "text": "What are the primary differences between black holes and neutron stars?",
+        "label": "research"
+    },
+    {
+        "text": "Give me a summary of the French Revolution's main causes.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the concept of quantum entanglement using a simple analogy.",
+        "label": "research"
+    },
+    {
+        "text": "What is the cultural significance of the Renaissance period?",
+        "label": "research"
+    },
+    {
+        "text": "Briefly describe the functions of the human nervous system.",
+        "label": "research"
+    },
+    {
+        "text": "Explain the basics of supply and demand in economics.",
+        "label": "research"
+    },
+    {
+        "text": "What are the major milestones in the development of the internet?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the key findings of the latest climate change report.",
+        "label": "research"
+    },
+    {
+        "text": "Should I invest in index funds or individual tech stocks?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the ROI for a fifty thousand dollar marketing campaign.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I create a monthly budget for a small startup?",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the current trends in the global cryptocurrency market.",
+        "label": "finance"
+    },
+    {
+        "text": "What is the best way to save for a house downpayment?",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the tax implications of selling short-term stock options.",
+        "label": "finance"
+    },
+    {
+        "text": "Compare the risks of venture capital versus traditional bank loans.",
+        "label": "finance"
+    },
+    {
+        "text": "How can I diversify my retirement portfolio effectively right now?",
+        "label": "finance"
+    },
+    {
+        "text": "What does a high debt-to-equity ratio mean for a business?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the compound interest on ten thousand dollars over five years.",
+        "label": "finance"
+    },
+    {
+        "text": "Write a Python script to scrape news headlines from a website.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I fix a null pointer exception in Java?",
+        "label": "coding"
+    },
+    {
+        "text": "Explain how the merge sort algorithm works with an example.",
+        "label": "coding"
+    },
+    {
+        "text": "Write a CSS snippet to center a div element vertically.",
+        "label": "coding"
+    },
+    {
+        "text": "Debug this JavaScript function that isn't returning the expected value.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement user authentication using JWT in Nodejs?",
+        "label": "coding"
+    },
+    {
+        "text": "Show me a SQL query to join two tables on ID.",
+        "label": "coding"
+    },
+    {
+        "text": "What is the difference between a class and an object?",
+        "label": "coding"
+    },
+    {
+        "text": "Write a C++ program to find the largest number in array.",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the concept of recursion in computer programming for beginners.",
+        "label": "coding"
+    },
+    {
+        "text": "Perform a linear regression analysis on this housing price dataset.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the p-value and why is it important in statistics?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between supervised and unsupervised machine learning models.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I handle missing values in a large CSV file?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Interpret the results of this A/B test for website conversions.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is a confusion matrix and how is it used?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Identify the outliers in this set of monthly sales data.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How does a random forest classifier differ from a decision tree?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of data normalization in database management.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Visualize the correlation between advertising spend and revenue growth.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How can I automate my email replies using Zapier workflows?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a trigger to save Gmail attachments to Google Drive.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain how to integrate the Slack API with my Python app.",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow that syncs Shopify orders with a Trello board.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use webhooks to update a database automatically?",
+        "label": "automation"
+    },
+    {
+        "text": "Automate the process of posting Instagram photos to Twitter daily.",
+        "label": "automation"
+    },
+    {
+        "text": "What is the best tool for orchestrating microservices in the cloud?",
+        "label": "automation"
+    },
+    {
+        "text": "How do I schedule a recurring task using a CRON job?",
+        "label": "automation"
+    },
+    {
+        "text": "Connect my CRM to my email marketing tool via API.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain the benefits of using CI/CD pipelines for software development.",
+        "label": "automation"
+    },
+    {
+        "text": "Hello, how are you doing today? I hope you're well.",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a funny joke about a programmer and a cat.",
+        "label": "general_chat"
+    },
+    {
+        "text": "Good morning! What is the weather like in New York today?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you have any hobbies or things you like to do?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you recommend a good movie to watch this weekend?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Just stopping by to say hi. Hope your day is great!",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your favorite color and why do you like it?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me an interesting fact about dolphins to brighten my day.",
+        "label": "general_chat"
+    },
+    {
+        "text": "Who is your favorite historical figure and what did they do?",
+        "label": "general_chat"
+    },
+    {
+        "text": "What should I have for dinner tonight? Give me three ideas.",
+        "label": "general_chat"
+    }
+]

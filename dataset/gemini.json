@@ -1,0 +1,282 @@
+[
+    {
+        "text": "Draft a quick motivational speech for my sales team.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short script for a 30-second TikTok makeup tutorial.",
+        "label": "writer"
+    },
+    {
+        "text": "Create an SEO-friendly title for a baking blog post.",
+        "label": "writer"
+    },
+    {
+        "text": "Compose a formal letter resigning from my current job.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a catchy hook for a YouTube essay about movies.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a witty Tinder bio for a software engineer.",
+        "label": "writer"
+    },
+    {
+        "text": "Generate a professional email signature for a marketing director.",
+        "label": "writer"
+    },
+    {
+        "text": "Write a brief overview of our new landscaping services.",
+        "label": "writer"
+    },
+    {
+        "text": "Formulate an engaging community poll question for Twitter.",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a short, heartfelt toast for a wedding reception.",
+        "label": "writer"
+    },
+    {
+        "text": "Explain the historical significance of the Magna Carta.",
+        "label": "research"
+    },
+    {
+        "text": "What causes the Northern Lights to appear in the sky?",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the main differences between plant and animal cells.",
+        "label": "research"
+    },
+    {
+        "text": "Describe the primary function of the United Nations.",
+        "label": "research"
+    },
+    {
+        "text": "How does a jet engine actually generate thrust?",
+        "label": "research"
+    },
+    {
+        "text": "What are the core philosophical ideas of utilitarianism?",
+        "label": "research"
+    },
+    {
+        "text": "Explain the basic mechanics of tectonic plate movement.",
+        "label": "research"
+    },
+    {
+        "text": "Summarize the major events of the Cold War era.",
+        "label": "research"
+    },
+    {
+        "text": "What is the process of pasteurization and why matters?",
+        "label": "research"
+    },
+    {
+        "text": "Describe the cultural impact of the printing press invention.",
+        "label": "research"
+    },
+    {
+        "text": "Should I prioritize paying down student loans or investing?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the expected yield of a corporate bond portfolio.",
+        "label": "finance"
+    },
+    {
+        "text": "What are the tax benefits of a Health Savings Account?",
+        "label": "finance"
+    },
+    {
+        "text": "Analyze the financial viability of flipping a residential property.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I effectively manage cash flow during seasonal slumps?",
+        "label": "finance"
+    },
+    {
+        "text": "Explain the impact of a federal interest rate hike.",
+        "label": "finance"
+    },
+    {
+        "text": "What is a good debt-to-income ratio for a mortgage approval?",
+        "label": "finance"
+    },
+    {
+        "text": "Compare the long-term ROI of mutual funds versus ETFs.",
+        "label": "finance"
+    },
+    {
+        "text": "How can I minimize capital gains tax on stock sales?",
+        "label": "finance"
+    },
+    {
+        "text": "Calculate the depreciation of a newly purchased delivery van.",
+        "label": "finance"
+    },
+    {
+        "text": "How do I sort a dictionary by its values in Python?",
+        "label": "coding"
+    },
+    {
+        "text": "Write a shell script to find and delete empty directories.",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the concept of dependency injection in C#.",
+        "label": "coding"
+    },
+    {
+        "text": "Debug this Ruby script that keeps throwing a syntax error.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I center an image using Tailwind CSS?",
+        "label": "coding"
+    },
+    {
+        "text": "Write a SQL query to group sales by month and year.",
+        "label": "coding"
+    },
+    {
+        "text": "What is the difference between an interface and an abstract class?",
+        "label": "coding"
+    },
+    {
+        "text": "Show me how to parse XML data using JavaScript.",
+        "label": "coding"
+    },
+    {
+        "text": "Explain the purpose of a load balancer in cloud architecture.",
+        "label": "coding"
+    },
+    {
+        "text": "How do I mock an HTTP request in Jest?",
+        "label": "coding"
+    },
+    {
+        "text": "How do I calculate a moving average in pandas?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the difference between discrete and continuous probability distributions.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the best chart to show demographic breakdowns?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I handle class imbalance using SMOTE in Python?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the concept of a false positive in statistical testing.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What does a Pearson correlation coefficient of zero imply?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use Tableau to create an interactive dashboard?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain the basic principles of the Naive Bayes classifier.",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between variance and standard deviation?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I interpret a Q-Q plot for normality testing?",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Automate sending a welcome email when a new user registers.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use GitHub Actions to deploy to AWS?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a Zapier integration between Google Forms and Notion.",
+        "label": "automation"
+    },
+    {
+        "text": "Create a script to automatically download attachments from Outlook.",
+        "label": "automation"
+    },
+    {
+        "text": "Explain how to use Jenkins for continuous integration testing.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate my social media posting using Buffer?",
+        "label": "automation"
+    },
+    {
+        "text": "Set up a workflow to flag high-priority customer support emails.",
+        "label": "automation"
+    },
+    {
+        "text": "Automate the generation of weekly sales reports from Salesforce.",
+        "label": "automation"
+    },
+    {
+        "text": "How do I trigger a Slack alert on server downtime?",
+        "label": "automation"
+    },
+    {
+        "text": "Create a cron job to sync local files with Google Drive.",
+        "label": "automation"
+    },
+    {
+        "text": "Have a wonderful weekend, it was great talking to you!",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a silly pun about drinking too much coffee.",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is your favorite type of cloud in the sky?",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am feeling really excited about my vacation next week!",
+        "label": "general_chat"
+    },
+    {
+        "text": "Do you ever dream about electric sheep at night?",
+        "label": "general_chat"
+    },
+    {
+        "text": "That is absolutely hilarious, thank you for the good laugh!",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think aliens would look like in reality?",
+        "label": "general_chat"
+    },
+    {
+        "text": "Let us play a quick game of 20 questions together.",
+        "label": "general_chat"
+    },
+    {
+        "text": "I just ate the best pizza of my entire life.",
+        "label": "general_chat"
+    },
+    {
+        "text": "Good night, sleep tight, and do not let the bedbugs bite!",
+        "label": "general_chat"
+    }
+]

@@ -1,0 +1,1402 @@
+[
+    {
+        "text": "Write a founder story for a startup solving food waste globally",
+        "label": "writer"
+    },
+    {
+        "text": "Draft an email asking customers for a Google review after purchase",
+        "label": "writer"
+    },
+    {
+        "text": "Create a tagline for a mental wellness app targeting remote workers",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling hook for a cold outreach LinkedIn message",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a product comparison blog post between two project tools",
+        "label": "writer"
+    },
+    {
+        "text": "Write a welcome email for a newly launched private community",
+        "label": "writer"
+    },
+    {
+        "text": "Create copy for a paywall interstitial on a freemium news app",
+        "label": "writer"
+    },
+    {
+        "text": "Write an engaging tweet about a counterintuitive growth insight",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a year-in-review email celebrating company milestones",
+        "label": "writer"
+    },
+    {
+        "text": "Write a conversion-focused pricing page for a B2B SaaS product",
+        "label": "writer"
+    },
+    {
+        "text": "Create a product walkthrough email for newly activated users",
+        "label": "writer"
+    },
+    {
+        "text": "Write a concise executive bio for a conference speaker badge",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a re-permission email to comply with email marketing laws",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling pitch for a startup to speak at TED",
+        "label": "writer"
+    },
+    {
+        "text": "Create a short video ad script for a productivity app launch",
+        "label": "writer"
+    },
+    {
+        "text": "Write a job rejection email that leaves a positive impression",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a milestone celebration post for reaching ten thousand users",
+        "label": "writer"
+    },
+    {
+        "text": "Write a high-impact subject line for a product webinar invitation",
+        "label": "writer"
+    },
+    {
+        "text": "Create a tone guide for a playful yet professional fintech brand",
+        "label": "writer"
+    },
+    {
+        "text": "Write an end-of-trial email nudging users toward a paid plan",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a strategic narrative for a Series A investor pitch",
+        "label": "writer"
+    },
+    {
+        "text": "Write a feature release post for a developer-focused changelog",
+        "label": "writer"
+    },
+    {
+        "text": "Create a campaign concept for a back-to-school SaaS promotion",
+        "label": "writer"
+    },
+    {
+        "text": "Write a polished resignation letter for a senior executive",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a sponsorship proposal email for a niche podcast",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling meta description for a high-traffic blog post",
+        "label": "writer"
+    },
+    {
+        "text": "Create a sample script for a customer testimonial video shoot",
+        "label": "writer"
+    },
+    {
+        "text": "Write a tweet thread about the future of AI in creative work",
+        "label": "writer"
+    },
+    {
+        "text": "Draft an internal blog post introducing a new engineering process",
+        "label": "writer"
+    },
+    {
+        "text": "Write a short brand story for a women-led fintech company",
+        "label": "writer"
+    },
+    {
+        "text": "Create welcome screen copy for a habit-tracking mobile app",
+        "label": "writer"
+    },
+    {
+        "text": "Write a recap post after hosting a successful virtual summit",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a proposal to a brand for a content partnership deal",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling user persona narrative for a design sprint",
+        "label": "writer"
+    },
+    {
+        "text": "Create an email to re-engage users who never completed onboarding",
+        "label": "writer"
+    },
+    {
+        "text": "Write a quarterly product newsletter for enterprise customers",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a referral program explanation page for a SaaS product",
+        "label": "writer"
+    },
+    {
+        "text": "Write a board deck narrative summarizing company performance",
+        "label": "writer"
+    },
+    {
+        "text": "Create a headline and subheadline for a recruiting landing page",
+        "label": "writer"
+    },
+    {
+        "text": "Write a compelling story-driven Instagram caption for a product photo",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a customer education email about an underused product feature",
+        "label": "writer"
+    },
+    {
+        "text": "Write a community launch announcement for a Slack group",
+        "label": "writer"
+    },
+    {
+        "text": "Create a content brief for a listicle targeting startup operators",
+        "label": "writer"
+    },
+    {
+        "text": "Write a podcast episode intro script for a business show",
+        "label": "writer"
+    },
+    {
+        "text": "Draft a thank-you note from a CEO to the entire company team",
+        "label": "writer"
+    },
+    {
+        "text": "Write a creative About page for an unconventional consulting firm",
+        "label": "writer"
+    },
+    {
+        "text": "Create a product naming shortlist for a B2B invoicing tool",
+        "label": "writer"
+    },
+    {
+        "text": "Write a risk disclosure section for a fintech product landing page",
+        "label": "writer"
+    },
+    {
+        "text": "Draft an acquisition announcement that reassures existing customers",
+        "label": "writer"
+    },
+    {
+        "text": "Write a conversion email for users stuck on the free plan for months",
+        "label": "writer"
+    },
+    {
+        "text": "Explain what constitutional AI means in AI safety research",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a monad and a functor in functional programming",
+        "label": "research"
+    },
+    {
+        "text": "Describe how the citric acid cycle produces cellular energy",
+        "label": "research"
+    },
+    {
+        "text": "Explain what liquidity trap means in macroeconomics",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between inductive and deductive logic formally",
+        "label": "research"
+    },
+    {
+        "text": "Describe how NAND gates form the foundation of all computing logic",
+        "label": "research"
+    },
+    {
+        "text": "Explain what institutional memory is and why organizations lose it",
+        "label": "research"
+    },
+    {
+        "text": "What is the anthropic principle and why is it controversial",
+        "label": "research"
+    },
+    {
+        "text": "Describe how blood pressure regulation works in the body",
+        "label": "research"
+    },
+    {
+        "text": "Explain what semantic versioning means in software development",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a pull request and a merge request",
+        "label": "research"
+    },
+    {
+        "text": "Describe how active transport differs from passive diffusion in cells",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a confidence interval actually means in statistics",
+        "label": "research"
+    },
+    {
+        "text": "What is Boyle's law and what physical relationship does it describe",
+        "label": "research"
+    },
+    {
+        "text": "Describe how transformers handle long-range dependencies in text",
+        "label": "research"
+    },
+    {
+        "text": "Explain what category theory is and why mathematicians care about it",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between empathy and sympathy psychologically",
+        "label": "research"
+    },
+    {
+        "text": "Describe how load balancing distributes traffic across servers",
+        "label": "research"
+    },
+    {
+        "text": "Explain what the Lindy effect predicts about idea and technology survival",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a venture studio and a startup accelerator",
+        "label": "research"
+    },
+    {
+        "text": "Describe how the blood-brain barrier protects the central nervous system",
+        "label": "research"
+    },
+    {
+        "text": "Explain what span of control means in organizational design",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between horizontal and vertical integration in business",
+        "label": "research"
+    },
+    {
+        "text": "Describe how DNA polymerase replicates genetic material accurately",
+        "label": "research"
+    },
+    {
+        "text": "Explain what cold start problem means in recommendation systems",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a bug and a vulnerability in software",
+        "label": "research"
+    },
+    {
+        "text": "Describe what second-order effects mean in systems thinking",
+        "label": "research"
+    },
+    {
+        "text": "Explain how the Doppler effect changes perceived sound frequency",
+        "label": "research"
+    },
+    {
+        "text": "What is Dunbar's number and its implications for team size",
+        "label": "research"
+    },
+    {
+        "text": "Describe what a garbage collection pause means in runtime performance",
+        "label": "research"
+    },
+    {
+        "text": "Explain what the halo effect is in cognitive psychology",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a compiler and an interpreter",
+        "label": "research"
+    },
+    {
+        "text": "Describe how optogenetics allows scientists to control neurons with light",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a protocol in computer networking is and why it matters",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between nominal and real GDP in economics",
+        "label": "research"
+    },
+    {
+        "text": "Describe how protein folding determines its biological function",
+        "label": "research"
+    },
+    {
+        "text": "Explain what observability means in modern software engineering",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a confounder and a mediator in research",
+        "label": "research"
+    },
+    {
+        "text": "Describe how Keynesian economics differs from monetarist theory",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a hash collision is and how it affects data structures",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between scope and lifetime of a variable",
+        "label": "research"
+    },
+    {
+        "text": "Describe what mirror neurons are and their role in social cognition",
+        "label": "research"
+    },
+    {
+        "text": "Explain what the marshmallow test reveals about delayed gratification",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a stack overflow and a heap overflow",
+        "label": "research"
+    },
+    {
+        "text": "Describe how CMOS sensors capture light in digital cameras",
+        "label": "research"
+    },
+    {
+        "text": "Explain what a domain-specific language is and give common examples",
+        "label": "research"
+    },
+    {
+        "text": "What is Jevons paradox and how does it apply to energy efficiency",
+        "label": "research"
+    },
+    {
+        "text": "Describe how sleep stages differ and what happens in each phase",
+        "label": "research"
+    },
+    {
+        "text": "Explain what Conway's Game of Life demonstrates about complexity",
+        "label": "research"
+    },
+    {
+        "text": "What is the difference between a thesis and a hypothesis in research",
+        "label": "research"
+    },
+    {
+        "text": "How do I value a SaaS company using ARR multiples correctly",
+        "label": "finance"
+    },
+    {
+        "text": "What is a participating preferred share versus non-participating preferred",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate the dilutive impact of outstanding employee options",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a financial audit and a financial review",
+        "label": "finance"
+    },
+    {
+        "text": "How do I set up a personal investment policy statement",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a market order and a limit order",
+        "label": "finance"
+    },
+    {
+        "text": "How do I analyze gross margin trends for a hardware startup",
+        "label": "finance"
+    },
+    {
+        "text": "What is a side letter in a venture capital fund investment",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate the impact of pricing changes on gross profit",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between invoice factoring and invoice discounting",
+        "label": "finance"
+    },
+    {
+        "text": "How do I model the financial impact of adding a new sales hire",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a strategic reserve and a rainy day fund",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate a franchise opportunity from a financial perspective",
+        "label": "finance"
+    },
+    {
+        "text": "What is a qualified small business stock and its tax advantages",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate the value of a minority stake in a private company",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between price earnings growth ratio and PEG ratio",
+        "label": "finance"
+    },
+    {
+        "text": "How do I model tiered pricing impact on blended average revenue per user",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a hard close and a soft close in accounting",
+        "label": "finance"
+    },
+    {
+        "text": "How do I create a budget variance report for monthly review",
+        "label": "finance"
+    },
+    {
+        "text": "What is a super pro-rata right in a startup investment deal",
+        "label": "finance"
+    },
+    {
+        "text": "How do I assess the quality of earnings in an acquisition target",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between owner earnings and free cash flow",
+        "label": "finance"
+    },
+    {
+        "text": "How do I model revenue concentration risk for a startup investor",
+        "label": "finance"
+    },
+    {
+        "text": "What is a springing maturity clause in debt agreements",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate blended cost of capital across debt and equity",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a roll-up strategy and organic growth",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate the financial sustainability of a nonprofit organization",
+        "label": "finance"
+    },
+    {
+        "text": "What is an ESOP and how does it affect a company cap table",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate the price-to-sales ratio and when is it useful",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a hard asset and a soft asset",
+        "label": "finance"
+    },
+    {
+        "text": "How do I use the DuPont framework to analyze return on equity",
+        "label": "finance"
+    },
+    {
+        "text": "What is a negative pledge clause in a loan covenant",
+        "label": "finance"
+    },
+    {
+        "text": "How do I model the impact of seasonality on monthly cash flow",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a comfort letter and a fairness opinion",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate the financial impact of remote work on office costs",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between ARR and TCV in B2B SaaS sales",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate adjusted EBITDA for a company with high stock comp",
+        "label": "finance"
+    },
+    {
+        "text": "What is a market neutral strategy in hedge fund investing",
+        "label": "finance"
+    },
+    {
+        "text": "How do I project operating expenses as a percentage of revenue",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between a stub period and a full fiscal year",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate contribution margin per sales channel",
+        "label": "finance"
+    },
+    {
+        "text": "What is the role of an investment banker in a merger transaction",
+        "label": "finance"
+    },
+    {
+        "text": "How do I model the effect of discounting on annual contract values",
+        "label": "finance"
+    },
+    {
+        "text": "What is a management carve-out plan in a private equity buyout",
+        "label": "finance"
+    },
+    {
+        "text": "How do I evaluate risk-adjusted returns across different asset classes",
+        "label": "finance"
+    },
+    {
+        "text": "What is a deficiency judgment and when does it arise in lending",
+        "label": "finance"
+    },
+    {
+        "text": "How do I calculate logo retention rate separately from revenue retention",
+        "label": "finance"
+    },
+    {
+        "text": "What is the difference between yield to maturity and current yield on bonds",
+        "label": "finance"
+    },
+    {
+        "text": "How do I account for deferred sales commissions under ASC 340",
+        "label": "finance"
+    },
+    {
+        "text": "What is a share repurchase program and how does it return value to shareholders",
+        "label": "finance"
+    },
+    {
+        "text": "How do I implement a CRDT for a distributed collaborative document",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to serialize a Python dataclass to and from JSON",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a resilient HTTP client with retries and timeouts in Go",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to implement a thread-safe singleton pattern in Python",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a time-based one-time password system in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to find all combinations that sum to a target value",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a document search engine using vector embeddings",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to implement a command pattern for undo-redo functionality",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement database read replicas with automatic failover",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python function to chunk large text into overlapping windows",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a basic OAuth2 authorization code flow server",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to find the maximum subarray sum using Kadane's algorithm",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement request coalescing to reduce redundant API calls",
+        "label": "coding"
+    },
+    {
+        "text": "Write a class to manage connection pooling for an HTTP client",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a headless browser automation script with Playwright",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to implement merge sort on a linked list",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a workflow engine with state transitions in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to detect SQL injection patterns in user input strings",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use abstract base classes to enforce interface contracts in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write a JavaScript function to deep compare two objects for equality",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a changelog pattern for database audit trails",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to compress and decompress strings using run-length encoding",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a sidecar proxy pattern for service communication",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python script to automatically generate OpenAPI documentation",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a custom authorization middleware for a FastAPI app",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to implement a min-heap data structure from scratch",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement log aggregation and structured search in Python",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to build a simple reactive state store like Zustand",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement PKCE flow for mobile OAuth2 authentication",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to detect and merge overlapping intervals in a list",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build an API gateway with authentication and routing in Node",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python function to batch embed documents with rate limit handling",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement change data capture from a PostgreSQL database",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to implement sparse matrix multiplication efficiently",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a multi-step form wizard with validation in React",
+        "label": "coding"
+    },
+    {
+        "text": "Write a script to profile and visualize function call graphs in Python",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement idempotent message processing in a Kafka consumer",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function that builds and evaluates a simple expression tree",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement cursor pagination for a large sorted dataset",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to build a simple pub-sub event bus in TypeScript",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement a health check endpoint with dependency probing",
+        "label": "coding"
+    },
+    {
+        "text": "Write a Python script to monitor and alert on disk usage thresholds",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement column-store optimizations for analytical queries",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to convert a recursive algorithm to iterative using a stack",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a retry queue with dead letter handling in RabbitMQ",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to implement a bidirectional map data structure in Python",
+        "label": "coding"
+    },
+    {
+        "text": "How do I implement server-side rendering with hydration in React",
+        "label": "coding"
+    },
+    {
+        "text": "Write a function to solve the knapsack problem using dynamic programming",
+        "label": "coding"
+    },
+    {
+        "text": "How do I build a distributed rate limiter using Redis and Lua scripts",
+        "label": "coding"
+    },
+    {
+        "text": "Write code to implement a persistent queue backed by a file on disk",
+        "label": "coding"
+    },
+    {
+        "text": "How do I use Bayesian optimization to tune machine learning hyperparameters",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a receiver operating characteristic curve tells us about a model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a multi-touch marketing attribution model from raw data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between a generalized linear model and linear regression",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I detect and fix data leakage in a machine learning pipeline",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a variational inference algorithm is optimizing for",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I measure the statistical significance of a business metric change",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between ridge regression and lasso regression",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I apply a funnel analysis to a multi-step conversion process",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a posterior predictive distribution tells us in Bayesian models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use propensity score matching in observational study analysis",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between a one-tailed and two-tailed hypothesis test",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I train a named entity recognition model on custom domain data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what a log-linear model is used for in count data analysis",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I compute and interpret the Gini coefficient in income data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between accuracy and calibration in forecasting models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform multi-variate time series anomaly detection",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what sparse coding is used for in neural network representations",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I design a pre-post analysis for a non-randomized intervention",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the relationship between entropy and model uncertainty in ML",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I aggregate individual predictions into an ensemble forecast",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what quantile regression tells us beyond mean prediction",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I measure treatment effect heterogeneity across subgroups",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between a Dirichlet process and a Gaussian process",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use cosine similarity to build a document deduplication system",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what token classification means in natural language processing",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I analyze the reliability of a measurement scale using Cronbach alpha",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between sparse and dense retrieval in search systems",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I apply transfer learning to a tabular data classification problem",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what the silhouette score tells us about clustering quality",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a real-time dashboard for monitoring ML model performance",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between concept drift and data drift in production ML",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I identify and handle multicollinearity in a regression model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what word mover distance is used for in NLP similarity tasks",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform a power calculation for a two-proportion z-test",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between a confusion matrix and a cost matrix",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a knowledge graph from unstructured text documents",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what the Diebold-Mariano test is used for in forecasting",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I detect and mitigate proxy discrimination in a predictive model",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between micro and macro averaging in classification metrics",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I use ARIMA models to forecast time series with trend and seasonality",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what the inductive bias of a convolutional neural network is",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I estimate the economic value of a data asset for a company",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between a token and a sentence in NLP preprocessing",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I design a data quality framework for a production data warehouse",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain what matrix factorization learns in collaborative filtering models",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I build a self-supervised pretraining pipeline for tabular data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "What is the difference between parametric and nonparametric density estimation",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I perform topic modeling on short social media text data",
+        "label": "data_analysis"
+    },
+    {
+        "text": "Explain how positional encoding helps transformers understand token order",
+        "label": "data_analysis"
+    },
+    {
+        "text": "How do I automate deployment of a multi-service app with Docker Compose",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to automatically generate weekly SEO performance reports",
+        "label": "automation"
+    },
+    {
+        "text": "How do I set up automated API contract testing in a CI pipeline",
+        "label": "automation"
+    },
+    {
+        "text": "Create a system to auto-generate data dictionaries from database schemas",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate the ingestion of PDF reports into a data warehouse",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to monitor and auto-rebalance a stock portfolio",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Flyte to orchestrate a distributed ML training job",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to send Slack alerts when churn risk score rises",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate the onboarding checklist for new engineering hires",
+        "label": "automation"
+    },
+    {
+        "text": "Build a pipeline to auto-classify and route incoming webhook events",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate daily reconciliation between payment and order systems",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow that summarizes long email threads automatically",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Argo Workflows to run parallel data processing jobs",
+        "label": "automation"
+    },
+    {
+        "text": "Build a bot to auto-populate project briefs from a Notion template",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate security group rules audit across cloud accounts",
+        "label": "automation"
+    },
+    {
+        "text": "Create a pipeline to auto-ingest and index new research papers daily",
+        "label": "automation"
+    },
+    {
+        "text": "How do I build an auto-scaling worker pool for background job processing",
+        "label": "automation"
+    },
+    {
+        "text": "Build a system to auto-detect broken links across a large website",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate monthly payroll reporting from HR and finance tools",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to generate personalized onboarding paths for users",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Keda to autoscale Kubernetes pods based on queue depth",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to auto-generate test data fixtures for development",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate IP whitelisting updates across firewall configurations",
+        "label": "automation"
+    },
+    {
+        "text": "Create a pipeline to auto-summarize customer calls and log them in CRM",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate infrastructure drift detection and remediation",
+        "label": "automation"
+    },
+    {
+        "text": "Build a workflow to auto-notify stakeholders of data pipeline failures",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Zapier to automate a lead nurturing sequence from a webform",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to sync customer entitlements between billing and app",
+        "label": "automation"
+    },
+    {
+        "text": "How do I build an automated changelog from merged pull request descriptions",
+        "label": "automation"
+    },
+    {
+        "text": "Build a system to auto-generate API usage reports for enterprise clients",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate spinning up preview environments for each pull request",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow to trigger compliance checks before contract renewals",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Robocorp to automate legacy desktop application workflows",
+        "label": "automation"
+    },
+    {
+        "text": "Build a pipeline to automatically tag cloud resources with cost center codes",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate business logic tests from natural language specifications",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to alert when a competitor publishes new pricing pages",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use OpenAI function calling to build a structured data pipeline",
+        "label": "automation"
+    },
+    {
+        "text": "Build a system to automatically translate and localize in-app strings",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate generating monthly board reporting packages",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow to auto-detect and mask PII in data warehouse tables",
+        "label": "automation"
+    },
+    {
+        "text": "How do I build an automated status page that reflects real system health",
+        "label": "automation"
+    },
+    {
+        "text": "Build a pipeline to auto-transcribe and search across recorded meetings",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate capacity planning forecasts from infrastructure metrics",
+        "label": "automation"
+    },
+    {
+        "text": "Create an automation to sync job postings across multiple hiring platforms",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Modal to run serverless GPU workloads automatically",
+        "label": "automation"
+    },
+    {
+        "text": "Build a system that auto-grades coding challenge submissions with tests",
+        "label": "automation"
+    },
+    {
+        "text": "How do I automate generating and distributing audit trail reports",
+        "label": "automation"
+    },
+    {
+        "text": "Create a workflow to automatically split and route multi-product invoices",
+        "label": "automation"
+    },
+    {
+        "text": "How do I use Apache NiFi to automate complex data routing between systems",
+        "label": "automation"
+    },
+    {
+        "text": "Build a bot to auto-summarize weekly GitHub activity across all repos",
+        "label": "automation"
+    },
+    {
+        "text": "What is the most interesting thing about how music affects the brain",
+        "label": "general_chat"
+    },
+    {
+        "text": "I need a creative name for my new side project, can you help",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a short story where the villain turns out to be kind",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think is the most underrated skill for being happy",
+        "label": "general_chat"
+    },
+    {
+        "text": "I just got rejected from my dream job, what should I tell myself",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you describe the feeling of learning something new beautifully",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would a city designed entirely for pedestrians look like",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a fact about trees that will make me see them differently",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most interesting thing about the concept of time",
+        "label": "general_chat"
+    },
+    {
+        "text": "I want to start a new hobby this month, help me pick one",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you write a tiny fable with an unexpected moral at the end",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is something beautiful that most people walk past every day",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a fun fact about a language most people have never heard of",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would the world look like if everyone lived to be 150",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am feeling really grateful today, help me express it creatively",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most thought-provoking question a child has ever asked",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you describe the concept of home in a poetic way",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think the next great human adventure will be",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a short story about two strangers who change each other",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is a wildly underrated life pleasure that costs almost nothing",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am writing a letter to my younger self, what should I say",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you explain why laughter is contagious in a fun way",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would a truly perfect library feel like to be inside",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something about the deep ocean that is genuinely eerie",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the best argument for why mornings are actually wonderful",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you create a fictional holiday that celebrates failure and learning",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most surprising thing about how habits actually form",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me what color the emotion of hope would be and why",
+        "label": "general_chat"
+    },
+    {
+        "text": "I am taking a walk today, give me something interesting to think about",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the strangest coincidence that can be explained by math",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you write a short poem about the bravery of beginners",
+        "label": "general_chat"
+    },
+    {
+        "text": "What makes a conversation truly memorable according to your thinking",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me about a moment in history that gives you hope for humanity",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most fascinating thing about how cities grow organically",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you describe what curiosity would look like if it were a place",
+        "label": "general_chat"
+    },
+    {
+        "text": "I want to be kinder this week, give me three simple ways to start",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most interesting thing about the concept of zero",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a fun story about an inventor who solved the wrong problem",
+        "label": "general_chat"
+    },
+    {
+        "text": "What would you say is the quietest form of courage",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you design a fictional restaurant that serves only memories as food",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is one thing technology has made worse that we rarely admit",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me something about birds that most people would find surprising",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most interesting thing about how stories shape culture",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you write the world's smallest inspiring speech in three sentences",
+        "label": "general_chat"
+    },
+    {
+        "text": "What do you think silence communicates that words cannot",
+        "label": "general_chat"
+    },
+    {
+        "text": "Tell me a very short story about a map that leads somewhere unexpected",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the strangest way two unrelated ideas have been connected in history",
+        "label": "general_chat"
+    },
+    {
+        "text": "I just finished something I have been working on for months, celebrate with me",
+        "label": "general_chat"
+    },
+    {
+        "text": "What is the most interesting thing about the way children experience time",
+        "label": "general_chat"
+    },
+    {
+        "text": "Can you write a one-paragraph description of a perfect autumn evening",
+        "label": "general_chat"
+    }
+]
